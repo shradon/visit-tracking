@@ -1,0 +1,60 @@
+# --- 1С:Предприятие ---
+
+# Файлы информационной базы
+*.1cd
+*.1CL
+*.dt
+*.cfu
+
+# Журналы и служебные файлы платформы
+*.log
+*.lgp
+*.lck
+*.lck~
+*.cfl
+
+# Каталоги сборки и выгрузки
+build/
+out/
+bin/
+dist/
+
+# 1C:EDT
+.metadata/
+.settings/
+.project
+.classpath
+*.prefs
+
+# Временные и резервные файлы конфигуратора
+*.tmp
+*.bak
+*~
+
+# --- macOS ---
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# --- IDE и редакторы ---
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
